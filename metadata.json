@@ -1,0 +1,6 @@
+{
+  "name": "Topper Zone",
+  "description": "A premium modern educational platform for video lessons, MCQs, and local study notes download.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,47 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Subtle drop shadow for depth -->
+    <path
+        android:fillColor="#30000000"
+        android:pathData="M54,36 L86,48 L54,60 L22,48 Z" />
+    <path
+        android:fillColor="#30000000"
+        android:pathData="M38,52 L38,66 C38,74 70,74 70,66 L70,52 Z" />
+
+    <!-- Main Educational Graduation Cap Body (White and Orange Contrast) -->
+    <!-- Cap Base (Skull cap) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,50 L38,64 C38,72 70,72 70,64 L70,50 Z" />
+
+    <!-- Diamond Mortarboard top -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,34 L84,46 L54,58 L24,46 Z" />
+        
+    <!-- Diamond inner details (Gold/Orange Accent) -->
+    <path
+        android:fillColor="#EA580C"
+        android:pathData="M54,38 L78,46 L54,54 L30,46 Z" />
+
+    <!-- dangling academic tassel cord -->
+    <path
+        android:strokeColor="#EA580C"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M54,46 Q35,46 29,56" />
+
+    <!-- tassel brush piece -->
+    <path
+        android:fillColor="#EA580C"
+        android:pathData="M27,56 H31 V65 H27 Z" />
+        
+    <!-- Small central rivet -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M51,46 A3,3 0 1,1 57,46 A3,3 0 1,1 51,46" />
+</vector>
